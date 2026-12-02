@@ -10,8 +10,8 @@ permissions:
 
 jobs:
   build:
-    name: Resize Images
-    runs-on: ubuntu-latest
+    name: Resize and Deploy
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout stage
         uses: actions/checkout@v6
